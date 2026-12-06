@@ -28,7 +28,7 @@ jobs:
 
 
       - name: Create Package
-        uses: BigWigsMods/packager@0f24d2169de3ceb3b79a981311b2ebab4c6160c7 # v2
+        uses: BigWigsMods/packager@8b152ed271e91433e57db540a0a333c818b18402 # v2
         env:
           CF_API_KEY: ${{ secrets.CF_BUDS_API_KEY }}
           GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
